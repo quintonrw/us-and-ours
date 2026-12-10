@@ -231,7 +231,7 @@ html.menu-open .site-head{backdrop-filter:none;-webkit-backdrop-filter:none;back
 @media (max-width:900px){.menu-btn{display:block}.site-head .site-nav .nav-cta{display:none}}
 @media (min-width:901px){.mnav{display:none!important}}
 .site-head .logo{min-width:0}
-@media (max-width:480px){.site-head .logo .wm small{display:none}.site-head .logo-b .wm b{font-size:19px}.site-head .logo svg{width:46px}}
+@media (max-width:480px){.site-head .logo .wm small{display:none}.site-head .logo-b .wm b{font-size:19px}}
 .page[hidden]{display:none!important}
 .page{padding-bottom:0}
 
@@ -458,3 +458,9 @@ html.menu-open .site-head{backdrop-filter:none;-webkit-backdrop-filter:none;back
 /* Fees: stepfamily note and FAQ spacing */
 .fee-note{font-size:15.5px;font-style:italic;color:var(--muted)}
 .faq-band .faq{margin-top:clamp(28px,4vw,48px)}
+
+/* Logo lockup (wordmark + tagline SVG) */
+.logo .logo-img{display:block;height:58px;width:auto;aspect-ratio:1142/348}
+.site-foot .logo{--logo-wm:var(--bg);--logo-tag:color-mix(in srgb,var(--bg) 85%,transparent)}
+.site-foot .logo .logo-img{height:64px}
+@media (max-width:480px){.site-head .logo .logo-img{height:46px}}

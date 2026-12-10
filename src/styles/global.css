@@ -446,3 +446,15 @@ html.menu-open .site-head{backdrop-filter:none;-webkit-backdrop-filter:none;back
 @keyframes cardUp{from{opacity:0;transform:translateY(56px)}to{opacity:1;transform:none}}
 .card-up{animation:cardUp 1.2s var(--ease) both;animation-delay:var(--d,0s)}
 .armed .card-up{animation-play-state:paused}
+
+/* About: four approaches sit in a 2x2 grid */
+.approach.four{grid-template-columns:repeat(2,1fr);row-gap:clamp(36px,5vw,56px)}
+@media (max-width:860px){.approach.four{grid-template-columns:1fr}}
+/* About: credentials list */
+.creds{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.creds li{display:flex;flex-direction:column;gap:4px;padding-block:18px;border-bottom:1px solid var(--rule)}
+.creds strong{font-weight:500;font-size:18px;color:var(--ink)}
+.creds span{font-size:15.5px;color:var(--muted)}
+/* Fees: stepfamily note and FAQ spacing */
+.fee-note{font-size:15.5px;font-style:italic;color:var(--muted)}
+.faq-band .faq{margin-top:clamp(28px,4vw,48px)}

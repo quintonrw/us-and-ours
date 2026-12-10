@@ -16,5 +16,5 @@ export const nav = [
   { href: '/stepfamilies', label: 'Stepfamily' },
   { href: '/individuals', label: 'Individual' },
   { href: '/about', label: 'About' },
-  { href: '/fees', label: 'Fees' },
+  { href: '/fees', label: 'Fees & FAQ' },
 ];

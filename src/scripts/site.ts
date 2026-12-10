@@ -87,6 +87,7 @@ function wrapMask(el: Element, delay: number) {
     return;
   }
   el.classList.add('mask');
+  (el as HTMLElement).style.setProperty('--d', `${delay}s`); // list markers fade with their line
   while (el.firstChild) inner.append(el.firstChild);
   el.append(inner);
 }

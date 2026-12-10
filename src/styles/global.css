@@ -199,9 +199,9 @@ body{--bg:var(--b-ivory);--alt:var(--b-flax);--oat:var(--b-oat);--accent:var(--b
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--bg)}
 .site-head{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .4s,padding .4s}
 .site-head.scrolled{border-bottom-color:var(--rule)}
-.site-head .site-nav{padding-block:34px 22px;transition:padding .4s var(--ease)}
-.site-head.scrolled .site-nav{padding-block:14px}
-@media (max-width:900px){.site-head .site-nav{padding-block:24px 16px}.site-head.scrolled .site-nav{padding-block:12px}}
+/* Same header padding before and after scrolling. */
+.site-head .site-nav{padding-block:24px}
+@media (max-width:900px){.site-head .site-nav{padding-block:18px}}
 .site-nav ul a[aria-current="page"]{color:var(--accent)}
 .site-nav ul a[aria-current="page"]::after{transform:scaleX(1)}
 .menu-btn{all:unset;cursor:pointer;display:none;flex:none;width:44px;height:44px;position:relative;border-radius:2px}

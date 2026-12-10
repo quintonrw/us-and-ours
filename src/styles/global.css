@@ -127,6 +127,8 @@ h1,h2,h3{margin:0;font-weight:400;text-wrap:balance}
 /* Scroll reveals: site.ts wraps text in .mask lines (the hero's motion) and plays them when each block scrolls into view. */
 .armed .mask>span,.armed .mk-fade{animation-play-state:paused}
 .mk-fade{animation:fade 1.2s var(--ease-soft) both;animation-delay:var(--d,0s)}
+.checks li.mask::before{animation:fade 1.2s var(--ease-soft) both;animation-delay:calc(var(--d,0s) + .15s)}
+.armed .checks li.mask::before{animation-play-state:paused}
 @media (prefers-reduced-motion: reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }

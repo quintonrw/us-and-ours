@@ -1,0 +1,29 @@
+# Deploys the site to the Us & Ours Cloudflare account on every push to main.
+# Needs one repo secret: CLOUDFLARE_API_TOKEN (Cloudflare token with
+# "Edit Cloudflare Workers" permissions on that account).
+name: Deploy to Cloudflare
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-cloudflare
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_ACCOUNT_ID: ba0afcadae5881e8c0dc456fdeaae35c
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npx wrangler deploy

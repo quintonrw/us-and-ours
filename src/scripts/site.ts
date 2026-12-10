@@ -68,7 +68,7 @@ function maskItems(root: Element, out: Element[]) {
   for (const el of Array.from(root.children)) {
     if (el.matches('img, picture, form, input, textarea, select, .photo, .mask, br')) continue;
     if (el.matches('svg')) { out.push(el); continue; }
-    if (el.matches('.btn')) { out.push(el); continue; }
+    if (el.matches('.btn, details')) { out.push(el); continue; }
     const d = getComputedStyle(el).display;
     const container = el.matches('div, ul, ol, section, article, header, figure, blockquote, nav') || ((d === 'grid' || d === 'flex') && el.children.length > 0);
     if (container) maskItems(el, out); else out.push(el);
@@ -79,7 +79,8 @@ function wrapMask(el: Element, delay: number) {
   const inner = document.createElement('span');
   inner.className = 'ml';
   inner.style.setProperty('--d', `${delay}s`);
-  if (el.matches('.btn')) {
+  // Buttons and FAQ <details> move whole into the mask, so <summary> stays their first child.
+  if (el.matches('.btn, details')) {
     const outer = document.createElement('div');
     outer.className = 'mask';
     el.replaceWith(outer); outer.append(inner); inner.append(el);

@@ -231,7 +231,7 @@ html.menu-open .site-head{backdrop-filter:none;-webkit-backdrop-filter:none;back
 @media (max-width:900px){.menu-btn{display:block}.site-head .site-nav .nav-cta{display:none}}
 @media (min-width:901px){.mnav{display:none!important}}
 .site-head .logo{min-width:0}
-@media (max-width:480px){.site-head .logo .wm small{display:none}.site-head .logo-b .wm b{font-size:19px}.site-head .logo svg{width:46px}}
+@media (max-width:480px){.site-head .logo .wm small{display:none}.site-head .logo-b .wm b{font-size:19px}}
 .page[hidden]{display:none!important}
 .page{padding-bottom:0}
 
@@ -446,3 +446,21 @@ html.menu-open .site-head{backdrop-filter:none;-webkit-backdrop-filter:none;back
 @keyframes cardUp{from{opacity:0;transform:translateY(56px)}to{opacity:1;transform:none}}
 .card-up{animation:cardUp 1.2s var(--ease) both;animation-delay:var(--d,0s)}
 .armed .card-up{animation-play-state:paused}
+
+/* About: four approaches sit in a 2x2 grid */
+.approach.four{grid-template-columns:repeat(2,1fr);row-gap:clamp(36px,5vw,56px)}
+@media (max-width:860px){.approach.four{grid-template-columns:1fr}}
+/* About: credentials list */
+.creds{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.creds li{display:flex;flex-direction:column;gap:4px;padding-block:18px;border-bottom:1px solid var(--rule)}
+.creds strong{font-weight:500;font-size:18px;color:var(--ink)}
+.creds span{font-size:15.5px;color:var(--muted)}
+/* Fees: stepfamily note and FAQ spacing */
+.fee-note{font-size:15.5px;font-style:italic;color:var(--muted)}
+.faq-band .faq{margin-top:clamp(28px,4vw,48px)}
+
+/* Logo lockup (wordmark + tagline SVG) */
+.logo .logo-img{display:block;height:58px;width:auto;aspect-ratio:1142/348}
+.site-foot .logo{--logo-wm:var(--bg);--logo-tag:color-mix(in srgb,var(--bg) 85%,transparent)}
+.site-foot .logo .logo-img{height:64px}
+@media (max-width:480px){.site-head .logo .logo-img{height:46px}}

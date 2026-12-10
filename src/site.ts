@@ -3,7 +3,7 @@ export const site = {
   name: 'Us & Ours Counselling',
   phone: '236-638-7701',
   phoneHref: 'tel:+12366387701',
-  email: 'hello@usandours.com',
+  email: 'hello@usandours.ca',
   address: '941 Kings Rd, Victoria, BC V8T 1W7',
   // Replace with Rachel's Jane booking link once confirmed. Until then, buttons go to /contact.
   bookingUrl: '/contact',
@@ -16,5 +16,5 @@ export const nav = [
   { href: '/stepfamilies', label: 'Stepfamily' },
   { href: '/individuals', label: 'Individual' },
   { href: '/about', label: 'About' },
-  { href: '/fees', label: 'Fees' },
+  { href: '/fees', label: 'Fees & FAQ' },
 ];

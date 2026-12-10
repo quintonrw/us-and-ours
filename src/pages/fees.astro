@@ -4,28 +4,47 @@ import Forms from '../components/Forms.astro';
 import Close from '../components/Close.astro';
 import { site } from '../site';
 ---
-<Base title="Fees" description="Counselling fees for couples and individual sessions with Rachel Glover, RCC, plus a free 15-minute consultation.">
+<Base title="Fees & FAQ" description="Counselling fees and frequently asked questions for couples, stepfamily and individual counselling with Rachel Glover, RCC, plus a free 15-minute consultation.">
   <div class="wrap"><section class="pg-hero">
     <div class="copy">
-      <p class="eyebrow rise" style="--d:.1s">Fees</p>
-      <h1 class="b-h1"><span class="mask"><span style="--d:.2s">Clear fees,</span></span><span class="mask acc"><span style="--d:.36s">set out up front.</span></span></h1>
-      <p class="lede rise" style="--d:.65s">Every new client starts with a free 15-minute consultation, a chance to tell me a little about what’s going on and ask questions.</p>
+      <p class="eyebrow rise" style="--d:.1s">Fees &amp; FAQ</p>
+      <h1 class="b-h1"><span class="mask"><span style="--d:.2s">An investment in</span></span><span class="mask acc"><span style="--d:.36s">meaningful change.</span></span></h1>
+      <p class="lede rise" style="--d:.65s">Every new client starts with a free 15-minute consultation. This is an opportunity to share a little about what’s bringing you to counselling, ask questions, learn more about my approach and determine whether we’re a good fit.</p>
       <div class="rise" style="--d:.8s;display:flex;gap:14px 20px;flex-wrap:wrap;align-items:center"><a class="btn" href={site.bookingUrl}>Book a free 15-minute consultation <span class="arr">→</span></a></div>
     </div>
     <Forms kind="two" />
   </section></div>
 
   <section class="band alt"><div class="wrap a1-fees">
-    <div class="reveal stack"><p class="eyebrow">Session fees</p><h2 class="b-h1 h2">Couples and individual counselling</h2><p class="body">Sessions are available in-person in Victoria or virtually across BC.</p></div>
+    <div class="reveal stack"><p class="eyebrow">Session fees</p><h2 class="b-h1 h2">Couples and individual counselling</h2><p class="body">Sessions are available in person in Victoria or virtually across BC.</p></div>
     <div class="reveal stack" style="gap:36px">
       <div><p class="list-label">Couples counselling</p>
         <ul class="fee-list">
-          <li><span class="what">60-minute session</span><span class="len"></span><span class="amt">$180</span></li>
-          <li><span class="what">75-minute session</span><span class="len"></span><span class="amt">$225</span></li>
-          <li><span class="what">90-minute session</span><span class="len"></span><span class="amt">$270</span></li>
+          <li><span class="what">60-minute session</span><span class="len"></span><span class="amt">$170</span></li>
+          <li><span class="what">75-minute session</span><span class="len"></span><span class="amt">$210</span></li>
+          <li><span class="what">90-minute session</span><span class="len"></span><span class="amt">$255</span></li>
         </ul></div>
       <div><p class="list-label">Individual counselling</p>
         <ul class="fee-list"><li><span class="what">60-minute session</span><span class="len"></span><span class="amt">$140</span></li></ul></div>
+      <p class="fee-note">Stepfamily counselling is available to individuals and couples at the corresponding session rates.</p>
+    </div>
+  </div></section>
+
+  <section class="band faq-band"><div class="wrap split2">
+    <div class="reveal"><p class="eyebrow">FAQ</p><h2 class="b-h1 h2" style="margin-top:16px">Frequently asked <span class="acc">questions.</span></h2></div>
+    <div class="reveal faq" style="margin-top:0">
+      <details><summary>What happens during the free consultation?<span class="pm" aria-hidden="true"></span></summary><p>The free 15-minute consultation is an opportunity to share a little about what’s bringing you to counselling, learn more about my approach and ask any questions you may have. It allows us to determine whether we’re a good fit before moving forward.</p></details>
+      <details><summary>What can we expect from couples counselling?<span class="pm" aria-hidden="true"></span></summary><p>Couples counselling typically begins with an initial session together, followed by an individual session with each partner. This allows me to better understand your relationship history, individual experiences and perspectives. We then come back together to identify key areas of focus and establish a direction for our work.</p></details>
+      <details><summary>Which session length should we book?<span class="pm" aria-hidden="true"></span></summary><p>While 60-minute sessions may be sufficient for some couples, 75- or 90-minute sessions allow more time for deeper exploration, meaningful dialogue and practical skill-building. I generally recommend a longer session for your initial couples appointment.</p></details>
+      <details><summary>How often should I attend counselling?<span class="pm" aria-hidden="true"></span></summary><p>Weekly or biweekly sessions are often beneficial when beginning counselling, as they help build momentum and continuity. The frequency of sessions will depend on your circumstances, goals, feasibility and availability.</p></details>
+      <details><summary>Is counselling covered by extended health benefits?<span class="pm" aria-hidden="true"></span></summary><p>Many extended health benefit plans cover services provided by a Registered Clinical Counsellor (RCC). As coverage varies between providers and plans, I recommend confirming your coverage directly with your insurance provider. A receipt will be provided following each session for reimbursement purposes.</p></details>
+      <details><summary>Do you offer in-person and online counselling?<span class="pm" aria-hidden="true"></span></summary><p>Yes. In-person sessions are available in Victoria, BC, and virtual counselling is available to clients throughout British Columbia.</p></details>
+      <details><summary>Do we need to be experiencing serious difficulties to benefit from couples counselling?<span class="pm" aria-hidden="true"></span></summary><p>Not at all. Couples counselling can be equally valuable for those looking to strengthen their relationship, develop healthier communication habits or navigate life transitions. You don’t need to wait until your relationship is in crisis to invest in it.</p></details>
+      <details><summary>What if my partner is reluctant to attend counselling?<span class="pm" aria-hidden="true"></span></summary><p>It’s not uncommon for partners to have different levels of enthusiasm or readiness for counselling. The free consultation can provide an opportunity to ask questions, address concerns and gain a better understanding of the process. Individual relationship counselling is also an option if your partner is not ready to attend.</p></details>
+      <details><summary>Will you take sides in couples counselling?<span class="pm" aria-hidden="true"></span></summary><p>My role is not to determine who is right or wrong, but to understand each partner’s perspective, identify unhelpful relationship patterns and support meaningful change. This includes encouraging both partners to take responsibility for their own behaviours and how they contribute to the relationship, while addressing harmful or unsafe behaviours where present.</p></details>
+      <details><summary>What is your cancellation policy?<span class="pm" aria-hidden="true"></span></summary><p>A minimum of 24 hours’ notice is required to cancel or reschedule an appointment. Appointments cancelled with less than 24 hours’ notice, or missed appointments, will be charged the full session fee.</p></details>
+      <details><summary>How do I pay for sessions?<span class="pm" aria-hidden="true"></span></summary><p>Payment is due after each session via e-transfer. A receipt will be provided for your records and, where applicable, submission to your extended health benefits provider.</p></details>
+      <details><summary>How long will I need to attend counselling?<span class="pm" aria-hidden="true"></span></summary><p>The length of counselling varies depending on your circumstances, goals and the nature of the challenges you’re experiencing. We’ll regularly revisit your goals and progress to ensure counselling continues to be purposeful and relevant to your needs.</p></details>
     </div>
   </div></section>
 

@@ -23,7 +23,7 @@ npx wrangler dev # serves dist/ the way Cloudflare will
 ## Before launch
 
 - [ ] Set `bookingUrl` in `src/site.ts` to Rachel's Jane booking link (buttons currently go to /contact).
-- [ ] Create a Formspree form that delivers to rachel@usandours.ca and set `formEndpoint` in `src/site.ts`.
+- [x] Formspree form created (`xyejwbgy`). Once rachel@usandours.ca receives mail, add it as a linked email in Formspree and switch the form's recipient to it.
 - [ ] Register the domain, add it as a Custom Domain on the `us-and-ours` Worker in Cloudflare, and update `site` in `astro.config.mjs` if it changes.
 - [ ] Confirm credentials on the About page and the privacy policy wording with Rachel.
 - [ ] Replace the office photo and map placeholders with real images.

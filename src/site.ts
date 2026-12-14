@@ -7,8 +7,8 @@ export const site = {
   address: '941 Kings Rd, Victoria, BC V8T 1W7',
   // Replace with Rachel's Jane booking link once confirmed. Until then, buttons go to /contact.
   bookingUrl: '/contact',
-  // Formspree form endpoint, e.g. https://formspree.io/f/abcdwxyz
-  formEndpoint: 'https://formspree.io/f/REPLACE_ME',
+  // Formspree form "Us & Ours website". Delivers to Quinton until rachel@ is verified in Formspree.
+  formEndpoint: 'https://formspree.io/f/xyejwbgy',
 };
 
 export const nav = [

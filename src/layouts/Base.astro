@@ -6,7 +6,7 @@ import Footer from '../components/Footer.astro';
 import { site } from '../site';
 interface Props { title: string; description: string }
 const { title, description } = Astro.props;
-const fullTitle = title === 'Home' ? 'Us & Ours Counselling · Couples & relationship counselling, Victoria BC' : `${title} · Us & Ours Counselling`;
+const fullTitle = title === 'Home' ? 'Us & Ours Counselling · Couples & marriage counselling, Victoria BC' : `${title} · Us & Ours Counselling`;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 // Structured data so Google knows this is a counselling practice in Victoria, BC (local search, map results).
 const origin = Astro.site!.origin;
@@ -15,7 +15,7 @@ const practice = {
   '@type': 'ProfessionalService',
   '@id': `${origin}/#practice`,
   name: site.name,
-  description: 'Couples, stepfamily and individual counselling with Rachel Glover, RCC. In-person in Victoria, BC and virtual across BC.',
+  description: 'Couples and marriage, stepfamily and individual counselling with Rachel Glover, RCC. In-person in Victoria, BC and virtual across BC.',
   url: `${origin}/`,
   logo: `${origin}/img/og-logo.jpg`,
   image: `${origin}/img/og-logo.jpg`,
@@ -39,12 +39,12 @@ const practice = {
     jobTitle: 'Registered Clinical Counsellor (RCC)',
     url: `${origin}/about`,
   },
-  knowsAbout: ['Couples counselling', 'Relationship counselling', 'Stepfamily counselling', 'Individual counselling', 'Gottman Method'],
+  knowsAbout: ['Couples counselling', 'Marriage counselling', 'Relationship counselling', 'Stepfamily counselling', 'Individual counselling', 'Gottman Method'],
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
     name: 'Counselling services',
     itemListElement: [
-      ['Couples counselling', '/couples'],
+      ['Couples & marriage counselling', '/couples'],
       ['Stepparent & stepfamily support', '/stepfamilies'],
       ['Individual counselling', '/individuals'],
     ].map(([name, path]) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name, url: `${origin}${path}` } })),

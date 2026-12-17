@@ -94,7 +94,7 @@ function wrapMask(el: Element, delay: number) {
 if (!calm) {
   // Hero entrance: eyebrow, lede and buttons join the headline's masked lines.
   document.querySelectorAll<HTMLElement>('.eyebrow.rise, .lede.rise, h1.rise, div.rise').forEach((el) => {
-    if (el.matches('.qform, .contact-cards, .photo, .legal-body, .draft')) return;
+    if (el.matches('.qform, .contact-cards, .photo, .legal-body')) return;
     const d = parseFloat(el.style.getPropertyValue('--d')) || 0;
     el.classList.remove('rise');
     if (el.matches('div')) { const items: Element[] = []; maskItems(el, items); items.forEach((it, i) => wrapMask(it, d + i * 0.08)); }

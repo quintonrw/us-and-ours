@@ -8,6 +8,7 @@ const say = (msg: string, err = false) => {
   status.hidden = false;
 };
 if (f) {
+  const email = f.dataset.email || 'rachel@usandours.ca';
   f.addEventListener('submit', async (e) => {
     e.preventDefault();
     let ok = true;
@@ -18,7 +19,7 @@ if (f) {
     });
     if (!ok) return;
     if (f.action.includes('REPLACE_ME')) {
-      say('The form isn’t connected yet. Please email hello@usandours.ca in the meantime.', true);
+      say(`The form isn’t connected yet. Please email ${email} in the meantime.`, true);
       return;
     }
     const btn = f.querySelector('button[type=submit]') as HTMLButtonElement | null;
@@ -29,7 +30,7 @@ if (f) {
       f.reset();
       say('Thanks, your message is on its way.');
     } catch {
-      say('Something went wrong sending that. Please try again, or email hello@usandours.ca.', true);
+      say(`Something went wrong sending that. Please try again, or email ${email}.`, true);
     } finally {
       if (btn) btn.disabled = false;
     }
